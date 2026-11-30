@@ -12,8 +12,8 @@ Which department and expense line drives the overspend, without repeating budget
 - **Rent is the biggest account:** +5,640 (+5.2%), 52% of the total overspend. The largest single cell is Sales / Rent at +2,940 (+7.0%).
 - Only one line is under budget: Finance / Travel, by EGP 360.
 
-![budget vs actual](budget_vs_actual.png)
-![variance dept account](variance_dept_account.png)
+![budget vs actual](images/budget_vs_actual.svg)
+![variance dept account](images/variance_dept_account.svg)
 
 ## Method
 Budget and actual are summed separately by month, department and account, then compared. Budget rows are never joined to GL rows, so budget is not repeated. Variance = actual - budget; positive means overspend.
